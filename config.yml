@@ -1,0 +1,14 @@
+# config.yml
+
+name: probabilistic-hazard-pathfinding-agent
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - pillow
+  - pip
+  - pip:
+      - imageio
